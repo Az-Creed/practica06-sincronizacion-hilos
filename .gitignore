@@ -1,0 +1,5 @@
+bin/
+.metadata/
+*.class
+*.log
+*.tmp
